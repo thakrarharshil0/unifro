@@ -79,7 +79,7 @@ const WhoWeAre = () => {
               <span className="title-break">CAPABILITIES</span>
             </h2> */}
             <div className="absolute inset-0 hidden xl:flex justify-center font-['Impact'] text-[80px] text-black/5 uppercase pointer-events-none min-[2500px]:text-[120px] ">
-              POST-TENSIONING ENGINERING CAPABILITIES
+              POST-TENSIONING ENGINEERING CAPABILITIES
             </div>
 
             <div className="pt-content-grid">

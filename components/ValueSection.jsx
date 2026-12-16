@@ -42,7 +42,7 @@ const sectors = [
     ),
     title: 'BASEMENTS & PODIUMS',
     image: '/assets/basement.png',
-    description: 'PT reduces slab thickness while efficiently handling heavy loads, limited heights,clean height and complex basement structural requirements.'
+    description: 'PT reduces slab thickness while efficiently handling heavy loads, limited heights, clean height and complex basement structural requirements.'
   },
   {
     icon: (

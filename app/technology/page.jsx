@@ -34,7 +34,7 @@ const geometryContent = {
       'No beams are visible',
       'More clear heights'
     ],
-    usage: 'Associat Podiums, Offices, Hotels, Parking structures'
+    usage: 'Associate Podiums, Offices, Hotels, Parking structures'
   },
   'FLAT SLAB WITH DROP PANELS (DROP CAP)': {
     image: '/assets/structural-geometry/flat_slab_with_drop_cap.png',
@@ -54,7 +54,7 @@ const geometryContent = {
       'PT slab is supported by post-tensioned beams',
       'Beam lines are visible in the ceiling structure'
     ],
-    usage: 'Industrial buildings, hospitals, schools, large span and high loading caring floors.'
+    usage: 'Industrial buildings, hospitals, schools, large span and high loading carrying floors.'
   },
   'PT BEAM WITH RCC SLAB': {
     image: '/assets/structural-geometry/pt_beam_with_rcc_slab.png',
@@ -64,7 +64,7 @@ const geometryContent = {
       'RCC slab is supported to the beams',
       'Beam grid pattern is visible in the structure'
     ],
-    usage: 'Function halls, showrooms, Bunglows and mixed structural systems.'
+    usage: 'Function halls, showrooms, Bungalows and mixed structural systems.'
   }
 };
 

@@ -130,7 +130,7 @@ export default function Page() {
     {
       number: '10',
       title: 'FLOOR COMPLETION',
-      description: "After 24 hours of stressing work, our team will cut the cable access length and plan for patta marking below the slab in the case of a PT slab.",
+      description: "After 24 hours of stressing work, our team will cut the cable excess length and plan for patta marking below the slab in the case of a PT slab.",
       icon: '/iconspngs/10.png'
     },
   ];
